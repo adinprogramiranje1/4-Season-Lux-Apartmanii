@@ -1,0 +1,3629 @@
+<!doctype html>
+<html lang="bs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4 Seasons Vlašić Lux Apartments | Vlašić</title>
+    <meta
+      name="description"
+      content="4 Seasons Vlašić Lux Apartments – udobni apartmani na Vlašiću, 70 m od FIS žičare. Besplatan WiFi, besplatno parkiralište, pogled na planine."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --navy: #132330;
+        --navy-2: #1c3240;
+        --navy-3: #24404f;
+        --forest: #2f4a3c;
+        --gold: #c89a52;
+        --gold-dark: #a97f3e;
+        --mint: #eef4ee;
+        --graybg: #f3f4f1;
+        --text: #1c2422;
+        --muted: #5c655f;
+        --white: #ffffff;
+        --radius: 18px;
+        --maxw: 1180px;
+        --shadow: 0 20px 50px -20px rgba(19, 35, 48, 0.25);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        font-family: "DM Sans", sans-serif;
+        color: var(--text);
+        background: var(--white);
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: "Poppins", sans-serif;
+        font-weight: 500;
+        margin: 0;
+        line-height: 1.15;
+        color: var(--navy);
+      }
+      p {
+        margin: 0;
+      }
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+      img {
+        max-width: 100%;
+        display: block;
+      }
+      .wrap {
+        max-width: var(--maxw);
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+      section {
+        padding: 96px 0;
+      }
+      .section-head {
+        max-width: 640px;
+        margin: 0 0 48px;
+      }
+      .section-head.center {
+        margin: 0 auto 56px;
+        text-align: center;
+      }
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-family: "DM Sans", sans-serif;
+        font-weight: 700;
+        font-size: 13px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--gold-dark);
+        margin-bottom: 14px;
+      }
+      .eyebrow svg {
+        width: 16px;
+        height: 16px;
+      }
+      h2.sec-title {
+        font-size: clamp(30px, 4vw, 44px);
+      }
+      .sec-sub {
+        color: var(--muted);
+        font-size: 17px;
+        margin-top: 14px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        font-family: "DM Sans", sans-serif;
+        font-weight: 700;
+        font-size: 15px;
+        padding: 16px 30px;
+        border-radius: 100px;
+        border: 1.5px solid transparent;
+        cursor: pointer;
+        transition: 0.25s ease;
+        white-space: nowrap;
+      }
+      .btn-gold {
+        background: var(--gold);
+        color: var(--navy);
+        border-color: var(--gold);
+      }
+      .btn-gold:hover {
+        background: var(--gold-dark);
+        border-color: var(--gold-dark);
+        transform: translateY(-2px);
+      }
+      .btn-outline {
+        background: transparent;
+        color: var(--white);
+        border-color: rgba(255, 255, 255, 0.55);
+      }
+      .btn-outline:hover {
+        background: rgba(255, 255, 255, 0.12);
+        border-color: #fff;
+      }
+      .btn-navy {
+        background: var(--navy);
+        color: #fff;
+        border-color: var(--navy);
+      }
+      .btn-navy:hover {
+        background: var(--navy-2);
+        transform: translateY(-2px);
+      }
+      .icon {
+        width: 26px;
+        height: 26px;
+        flex: none;
+      }
+      .btn svg {
+        width: 18px;
+        height: 18px;
+        flex: none;
+      }
+
+      /* ---------- HEADER ---------- */
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(19, 35, 48, 0.08);
+      }
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 16px 0;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .logo svg {
+        width: 46px;
+        height: 46px;
+      }
+      .logo-text {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.1;
+      }
+      .logo-text b {
+        font-family: "Poppins", sans-serif;
+        font-size: 18px;
+        color: var(--navy);
+        letter-spacing: 0.01em;
+      }
+      .logo-text span {
+        font-size: 11px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--gold-dark);
+        font-weight: 700;
+      }
+      nav.mainnav {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+      }
+      nav.mainnav a {
+        font-size: 14.5px;
+        font-weight: 500;
+        color: var(--navy);
+        position: relative;
+        padding: 4px 0;
+      }
+      nav.mainnav a:after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -2px;
+        width: 0;
+        height: 2px;
+        background: var(--gold);
+        transition: 0.25s;
+      }
+      nav.mainnav a:hover:after {
+        width: 100%;
+      }
+      .head-actions {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+      }
+      .lang-switch {
+        display: flex;
+        border: 1px solid rgba(19, 35, 48, 0.18);
+        border-radius: 100px;
+        overflow: hidden;
+        font-size: 12.5px;
+        font-weight: 700;
+      }
+      .lang-switch button {
+        background: transparent;
+        border: 0;
+        padding: 7px 13px;
+        cursor: pointer;
+        color: var(--muted);
+        font-family: "DM Sans", sans-serif;
+        font-weight: 700;
+      }
+      .lang-switch button.active {
+        background: var(--navy);
+        color: #fff;
+      }
+      .head-phone {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 700;
+        font-size: 14.5px;
+        color: var(--navy);
+      }
+      .head-phone svg {
+        width: 18px;
+        height: 18px;
+        color: var(--gold-dark);
+      }
+      .burger {
+        display: none;
+        background: none;
+        border: 0;
+        cursor: pointer;
+        padding: 6px;
+      }
+      .burger svg {
+        width: 26px;
+        height: 26px;
+        color: var(--navy);
+      }
+      .mobile-menu {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: var(--navy);
+        z-index: 1100;
+        flex-direction: column;
+        padding: 28px 26px;
+      }
+      .mobile-menu.open {
+        display: flex;
+      }
+      .mobile-menu .mclose {
+        align-self: flex-end;
+        background: none;
+        border: 0;
+        color: #fff;
+      }
+      .mobile-menu .mclose svg {
+        width: 28px;
+        height: 28px;
+      }
+      .mobile-menu a {
+        color: #fff;
+        font-size: 22px;
+        font-family: "Poppins", sans-serif;
+        padding: 14px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      .mobile-menu .mlang {
+        display: flex;
+        gap: 10px;
+        margin-top: 24px;
+      }
+      .mobile-menu .mlang button {
+        flex: 1;
+        padding: 12px;
+        border-radius: 100px;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        background: transparent;
+        color: #fff;
+        font-weight: 700;
+      }
+      .mobile-menu .mlang button.active {
+        background: var(--gold);
+        color: var(--navy);
+        border-color: var(--gold);
+      }
+
+      /* ---------- HERO ---------- */
+      .hero {
+        position: relative;
+        min-height: 92vh;
+        display: flex;
+        align-items: center;
+        color: #fff;
+        overflow: hidden;
+      }
+      .hero-bg {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+      }
+      .hero-bg img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .hero-bg:after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          rgba(19, 35, 48, 0.55) 0%,
+          rgba(19, 35, 48, 0.45) 35%,
+          rgba(19, 35, 48, 0.85) 100%
+        );
+      }
+      .hero-inner {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        padding: 140px 0 60px;
+      }
+      .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(255, 255, 255, 0.14);
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        padding: 8px 16px;
+        border-radius: 100px;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        margin-bottom: 26px;
+      }
+      .hero-badge svg {
+        width: 15px;
+        height: 15px;
+        color: var(--gold);
+      }
+      .hero h1 {
+        font-size: clamp(38px, 6vw, 68px);
+        color: #fff;
+        max-width: 780px;
+        font-weight: 500;
+      }
+      .hero h1 em {
+        font-style: normal;
+        color: var(--gold);
+      }
+      .hero p.lead {
+        margin-top: 22px;
+        max-width: 560px;
+        font-size: 18px;
+        color: rgba(255, 255, 255, 0.88);
+      }
+      .hero-stats {
+        display: flex;
+        gap: 28px;
+        margin-top: 30px;
+        flex-wrap: wrap;
+      }
+      .hero-stats div {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 14.5px;
+        font-weight: 500;
+      }
+      .hero-stats svg {
+        width: 20px;
+        height: 20px;
+        color: var(--gold);
+      }
+
+      /* booking widget */
+      .book-card {
+        margin-top: 46px;
+        background: #fff;
+        border-radius: var(--radius);
+        padding: 26px;
+        box-shadow: var(--shadow);
+        max-width: 920px;
+      }
+      .book-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr auto;
+        gap: 16px;
+        align-items: end;
+      }
+      .field {
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+      }
+      .field label {
+        font-size: 12px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--muted);
+      }
+      .field .input-wrap {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        border: 1.5px solid #e3e6e1;
+        border-radius: 12px;
+        padding: 12px 14px;
+        background: #fbfbfa;
+      }
+      .field .input-wrap svg {
+        width: 18px;
+        height: 18px;
+        color: var(--gold-dark);
+        flex: none;
+      }
+      .field input {
+        border: 0;
+        background: transparent;
+        font-family: "DM Sans", sans-serif;
+        font-size: 15px;
+        color: var(--text);
+        width: 100%;
+        outline: none;
+      }
+      .guests-combo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .guests-combo .stepper {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .guests-combo button {
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        border: 1px solid #d7dad4;
+        background: #fff;
+        color: var(--navy);
+        font-size: 15px;
+        line-height: 1;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .guests-combo span.count {
+        min-width: 16px;
+        text-align: center;
+        font-weight: 700;
+        font-size: 14px;
+        color: var(--navy);
+      }
+      .guests-combo .glabel {
+        font-size: 12.5px;
+        color: var(--muted);
+        min-width: 56px;
+      }
+      #checkBtn {
+        height: 50px;
+        padding: 0 26px;
+      }
+      .book-note {
+        font-size: 12.5px;
+        color: var(--muted);
+        margin-top: 14px;
+        display: flex;
+        gap: 8px;
+        align-items: flex-start;
+      }
+      .book-note svg {
+        width: 16px;
+        height: 16px;
+        flex: none;
+        margin-top: 1px;
+        color: var(--gold-dark);
+      }
+      @media (max-width: 860px) {
+        .book-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+        #checkBtn {
+          grid-column: 1/3;
+        }
+      }
+
+      /* ---------- ADVANTAGES ---------- */
+      .advantages {
+        background: var(--mint);
+      }
+      .adv-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+      .adv-card {
+        background: #fff;
+        border-radius: var(--radius);
+        padding: 30px 26px;
+        box-shadow: var(--shadow);
+      }
+      .adv-card .icon-wrap {
+        width: 56px;
+        height: 56px;
+        border-radius: 16px;
+        background: var(--navy);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+      }
+      .adv-card .icon-wrap svg {
+        width: 28px;
+        height: 28px;
+        color: var(--gold);
+      }
+      .adv-card h3 {
+        font-size: 19px;
+        margin-bottom: 8px;
+      }
+      .adv-card p {
+        color: var(--muted);
+        font-size: 15px;
+      }
+      @media (max-width: 900px) {
+        .adv-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      @media (max-width: 600px) {
+        .adv-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ---------- ROOMS ---------- */
+      .rooms-grid {
+        display: grid;
+        grid-template-columns: 1.3fr 1fr;
+        gap: 26px;
+      }
+      .room-card {
+        border-radius: var(--radius);
+        overflow: hidden;
+        background: #fff;
+        box-shadow: var(--shadow);
+        display: flex;
+        flex-direction: column;
+      }
+      .room-card .room-photos {
+        display: grid;
+        grid-template-columns: 1.4fr 1fr;
+        gap: 3px;
+        height: 300px;
+      }
+      .room-photos img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .room-photos .stack {
+        display: grid;
+        grid-template-rows: 1fr 1fr;
+        gap: 3px;
+      }
+      .room-body {
+        padding: 60px;
+      }
+      .room-body h3 {
+        font-size: 24px;
+      }
+      .room-tagline {
+        color: var(--gold-dark);
+        font-weight: 700;
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        margin-top: 6px;
+      }
+      .room-desc {
+        color: var(--muted);
+        margin-top: 14px;
+        font-size: 15px;
+      }
+      .room-specs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px;
+        margin-top: 20px;
+        padding-top: 20px;
+        border-top: 1px solid #ededeb;
+      }
+      .room-specs div {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--navy);
+      }
+      .room-specs svg {
+        width: 19px;
+        height: 19px;
+        color: var(--gold-dark);
+      }
+      .room-combo {
+        background: var(--navy);
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .room-combo .room-body h3 {
+        color: #fff;
+      }
+      .room-combo .room-desc {
+        color: rgba(255, 255, 255, 0.78);
+      }
+      .room-combo .room-specs {
+        border-color: rgba(255, 255, 255, 0.18);
+      }
+      .room-combo .room-specs div {
+        color: #fff;
+      }
+      .room-combo .single-img {
+        height: 220px;
+      }
+      .room-combo .single-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .amenity-block {
+        margin-top: 56px;
+        background: var(--mint);
+        border-radius: var(--radius);
+        padding: 36px 32px;
+        display: grid;
+        grid-template-columns: 1.3fr 1fr;
+        gap: 40px;
+      }
+      .amenity-block h3 {
+        font-size: 19px;
+        margin-bottom: 10px;
+      }
+      .amenity-block p {
+        color: var(--muted);
+        font-size: 15px;
+        line-height: 1.65;
+      }
+      .amenity-perks {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      .amenity-perks li {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+        font-size: 14.5px;
+        color: var(--text);
+      }
+      .amenity-perks .icon-wrap {
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+        background: var(--navy);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex: none;
+      }
+      .amenity-perks .icon-wrap svg {
+        width: 18px;
+        height: 18px;
+        color: var(--gold);
+      }
+      @media (max-width: 860px) {
+        .amenity-block {
+          grid-template-columns: 1fr;
+          padding: 26px 22px;
+        }
+      }
+      @media (max-width: 900px) {
+        .rooms-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ---------- GALLERY ---------- */
+      .gallery {
+        background: var(--graybg);
+      }
+      .gal-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-auto-rows: 170px;
+        gap: 12px;
+      }
+      .gal-grid figure {
+        margin: 0;
+        border-radius: 14px;
+        overflow: hidden;
+        cursor: pointer;
+        position: relative;
+      }
+      .gal-grid img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+      }
+      .gal-grid figure:hover img {
+        transform: scale(1.08);
+      }
+      .gal-grid figure.big {
+        grid-column: span 2;
+        grid-row: span 2;
+      }
+      @media (max-width: 860px) {
+        .gal-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .gal-grid figure.big {
+          grid-column: span 2;
+          grid-row: span 1;
+        }
+      }
+      .gal-subhead {
+        font-size: 19px;
+        font-family: "Poppins", sans-serif;
+        margin: 44px 0 18px;
+        color: var(--navy);
+      }
+      .gal-grid + .gal-subhead {
+        margin-top: 48px;
+      }
+      .video-block {
+        margin-top: 56px;
+      }
+      .video-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+      }
+      .video-card {
+        position: relative;
+        display: block;
+        border-radius: var(--radius);
+        overflow: hidden;
+        height: 220px;
+        box-shadow: var(--shadow);
+      }
+      .video-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: brightness(0.72);
+        transition: transform 0.5s ease;
+      }
+      .video-card:hover img {
+        transform: scale(1.06);
+      }
+      .video-card .play-btn {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.92);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .video-card .play-btn svg {
+        width: 26px;
+        height: 26px;
+        color: var(--navy);
+        margin-left: 3px;
+      }
+      .video-card span {
+        position: absolute;
+        left: 18px;
+        bottom: 16px;
+        color: #fff;
+        font-weight: 600;
+        font-size: 15px;
+        font-family: "Poppins", sans-serif;
+      }
+      @media (max-width: 860px) {
+        .video-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      .lightbox {
+        position: fixed;
+        inset: 0;
+        background: rgba(10, 16, 20, 0.92);
+        z-index: 2000;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 30px;
+      }
+      .lightbox.open {
+        display: flex;
+      }
+      .lightbox img {
+        max-width: min(90vw, 1100px);
+        max-height: 85vh;
+        border-radius: 12px;
+        object-fit: contain;
+      }
+      .lightbox button {
+        position: absolute;
+        top: 26px;
+        right: 30px;
+        background: none;
+        border: 0;
+        color: #fff;
+        cursor: pointer;
+      }
+      .lightbox button svg {
+        width: 32px;
+        height: 32px;
+      }
+      .lb-nav {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: rgba(255, 255, 255, 0.12);
+        border: 0;
+        color: #fff;
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .lb-nav svg {
+        width: 22px;
+        height: 22px;
+      }
+      .lb-prev {
+        left: 24px;
+      }
+      .lb-next {
+        right: 24px;
+      }
+
+      /* ---------- OFFERS ---------- */
+      .offers-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+      .offer-card {
+        border-radius: var(--radius);
+        padding: 30px;
+        background: var(--navy);
+        color: #fff;
+        box-shadow: var(--shadow);
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      .offer-card.alt {
+        background: var(--forest);
+      }
+      .offer-card.gold {
+        background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+        color: var(--navy);
+      }
+      .offer-card .icon-wrap {
+        width: 50px;
+        height: 50px;
+        border-radius: 14px;
+        background: rgba(255, 255, 255, 0.14);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .offer-card.gold .icon-wrap {
+        background: rgba(19, 35, 48, 0.14);
+      }
+      .offer-card .icon-wrap svg {
+        width: 26px;
+        height: 26px;
+      }
+      .offer-card h3 {
+        color: inherit;
+        font-size: 19px;
+      }
+      .offer-card p {
+        color: inherit;
+        opacity: 0.88;
+        font-size: 14.5px;
+      }
+      @media (max-width: 900px) {
+        .offers-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ---------- LOCATION ---------- */
+      .loc-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        align-items: start;
+      }
+      .loc-desc {
+        color: var(--muted);
+        font-size: 14.5px;
+        line-height: 1.7;
+        margin-top: 16px;
+      }
+      .loc-list {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        margin-top: 26px;
+      }
+      .loc-item {
+        display: flex;
+        gap: 14px;
+        align-items: flex-start;
+      }
+      .loc-item .icon-wrap {
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+        background: var(--mint);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex: none;
+      }
+      .loc-item .icon-wrap svg {
+        width: 21px;
+        height: 21px;
+        color: var(--forest);
+      }
+      .loc-item b {
+        display: block;
+        font-size: 15px;
+        color: var(--navy);
+      }
+      .loc-item span {
+        font-size: 14px;
+        color: var(--muted);
+      }
+      .map-wrap {
+        position: relative;
+        border-radius: var(--radius);
+        overflow: hidden;
+        box-shadow: var(--shadow);
+        height: 440px;
+      }
+      .map-wrap iframe {
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+      @media (max-width: 900px) {
+        .loc-grid {
+          grid-template-columns: 1fr;
+        }
+        .map-wrap {
+          height: 320px;
+        }
+      }
+
+      /* ---------- FAQ ---------- */
+      .faq {
+        background: var(--mint);
+      }
+      .faq-list {
+        max-width: 820px;
+        margin: 0 auto;
+      }
+      .faq-item {
+        background: #fff;
+        border-radius: 16px;
+        margin-bottom: 14px;
+        box-shadow: var(--shadow);
+        overflow: hidden;
+      }
+      .faq-q {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 22px 26px;
+        cursor: pointer;
+        font-weight: 600;
+        font-size: 16px;
+        color: var(--navy);
+      }
+      .faq-q svg {
+        width: 20px;
+        height: 20px;
+        color: var(--gold-dark);
+        flex: none;
+        transition: transform 0.25s;
+      }
+      .faq-item.open .faq-q svg {
+        transform: rotate(180deg);
+      }
+      .faq-a {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+      }
+      .faq-a p {
+        padding: 0 26px 22px;
+        color: var(--muted);
+        font-size: 15px;
+      }
+      .faq-item.open .faq-a {
+        max-height: 420px;
+      }
+
+      /* ---------- REVIEWS strip ---------- */
+      .reviews {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+        margin-top: 50px;
+      }
+      .review-card {
+        background: var(--graybg);
+        border-radius: 16px;
+        padding: 24px;
+      }
+      .review-score {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: var(--navy);
+        color: #fff;
+        font-weight: 700;
+        padding: 5px 12px;
+        border-radius: 100px;
+        font-size: 13px;
+        margin-bottom: 14px;
+      }
+      .review-card p.txt {
+        font-size: 14.5px;
+        color: var(--text);
+        font-style: italic;
+      }
+      .review-who {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 16px;
+        font-size: 13px;
+        color: var(--muted);
+        font-weight: 600;
+      }
+      @media (max-width: 900px) {
+        .reviews {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ---------- FINAL CTA ---------- */
+      .final-cta {
+        position: relative;
+        background: var(--navy);
+        color: #fff;
+        text-align: center;
+        overflow: hidden;
+      }
+      .final-cta .wrap {
+        position: relative;
+        z-index: 1;
+      }
+      .final-cta h2 {
+        color: #fff;
+        font-size: clamp(28px, 4vw, 42px);
+      }
+      .final-cta p {
+        color: rgba(255, 255, 255, 0.82);
+        max-width: 560px;
+        margin: 18px auto 34px;
+        font-size: 17px;
+      }
+      .final-cta .deco {
+        position: absolute;
+        inset: 0;
+        opacity: 0.15;
+        background:
+          radial-gradient(circle at 20% 20%, var(--gold), transparent 40%),
+          radial-gradient(circle at 80% 80%, var(--forest), transparent 40%);
+      }
+      .inquiry-card {
+        background: #fff;
+        border-radius: var(--radius);
+        padding: 34px;
+        max-width: 640px;
+        margin: 46px auto 0;
+        text-align: left;
+        box-shadow: var(--shadow);
+      }
+      .inquiry-card h3 {
+        color: var(--navy);
+        font-size: 19px;
+        margin-bottom: 18px;
+        text-align: center;
+      }
+      .inquiry-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+      .inquiry-grid .full {
+        grid-column: 1/3;
+      }
+      .inquiry-grid label {
+        font-size: 12px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--muted);
+        display: block;
+        margin-bottom: 6px;
+      }
+      .inquiry-grid input,
+      .inquiry-grid select,
+      .inquiry-grid textarea {
+        width: 100%;
+        border: 1px solid #d7dad4;
+        border-radius: 10px;
+        padding: 10px 12px;
+        font-family: "DM Sans", sans-serif;
+        font-size: 14.5px;
+        color: var(--text);
+        background: #fbfbfa;
+      }
+      .inquiry-grid textarea {
+        resize: vertical;
+        min-height: 70px;
+      }
+      .inquiry-captcha {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .inquiry-captcha span {
+        font-weight: 700;
+        color: var(--navy);
+        white-space: nowrap;
+      }
+      .inquiry-hp {
+        position: absolute;
+        left: -9999px;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+      }
+      .inquiry-note {
+        font-size: 12.5px;
+        color: var(--muted);
+        margin-top: 12px;
+      }
+      .inquiry-ok {
+        display: none;
+        margin-top: 14px;
+        font-size: 14px;
+        color: var(--forest);
+        font-weight: 600;
+      }
+      @media (max-width: 600px) {
+        .inquiry-grid {
+          grid-template-columns: 1fr;
+        }
+        .inquiry-grid .full {
+          grid-column: 1/2;
+        }
+      }
+
+      /* ---------- FOOTER ---------- */
+      footer {
+        background: #0e1b24;
+        color: #fff;
+        padding: 70px 0 30px;
+      }
+      .foot-grid {
+        display: grid;
+        grid-template-columns: 1.3fr 1fr 1fr 1fr;
+        gap: 40px;
+      }
+      .foot-logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 16px;
+      }
+      .foot-logo svg {
+        width: 40px;
+        height: 40px;
+      }
+      .foot-logo b {
+        font-family: "Poppins", sans-serif;
+        font-size: 19px;
+      }
+      footer p.tagline {
+        color: rgba(255, 255, 255, 0.65);
+        font-size: 14.5px;
+        max-width: 280px;
+      }
+      .foot-col h4 {
+        color: #fff;
+        font-size: 14px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        margin-bottom: 18px;
+        font-family: "DM Sans", sans-serif;
+        font-weight: 700;
+      }
+      .foot-col a,
+      .foot-col div.line {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: rgba(255, 255, 255, 0.75);
+        font-size: 14.5px;
+        margin-bottom: 12px;
+      }
+      .foot-col svg {
+        width: 17px;
+        height: 17px;
+        color: var(--gold);
+        flex: none;
+      }
+      .foot-bottom {
+        margin-top: 50px;
+        padding-top: 24px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.5);
+      }
+      .foot-social {
+        display: flex;
+        gap: 12px;
+      }
+      .foot-social a {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.08);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .foot-social svg {
+        width: 17px;
+        height: 17px;
+        color: #fff;
+      }
+      @media (max-width: 900px) {
+        .foot-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      @media (max-width: 560px) {
+        .foot-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ---------- MOBILE STICKY BAR ---------- */
+      .sticky-mobile {
+        display: none;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 900;
+        background: #fff;
+        box-shadow: 0 -8px 30px rgba(19, 35, 48, 0.18);
+        padding: 12px 16px;
+        gap: 10px;
+      }
+      .sticky-mobile a {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 14px;
+        border-radius: 100px;
+        font-weight: 700;
+        font-size: 14.5px;
+      }
+      .sticky-mobile svg {
+        width: 18px;
+        height: 18px;
+      }
+      .sticky-mobile .call {
+        background: var(--mint);
+        color: var(--navy);
+      }
+      .sticky-mobile .res {
+        background: var(--gold);
+        color: var(--navy);
+      }
+
+      @media (max-width: 860px) {
+        nav.mainnav,
+        .head-actions {
+          display: none;
+        }
+        .burger {
+          display: flex;
+        }
+        section {
+          padding: 64px 0;
+        }
+        .sticky-mobile {
+          display: flex;
+        }
+        body {
+          padding-bottom: 78px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ============ ICON SPRITE (hidden, reused via <use>) ============ -->
+    <svg width="0" height="0" style="position: absolute">
+      <defs>
+        <symbol
+          id="ic-mountain"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M2 20 L9 7 L13 13 L16 9 L22 20 Z" />
+          <path d="M9 7 L11 10 M16 9 L17.5 11.3" />
+        </symbol>
+        <symbol
+          id="ic-phone"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"
+          />
+        </symbol>
+        <symbol
+          id="ic-pin"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M12 22s7-7.5 7-12.5A7 7 0 0 0 5 9.5C5 14.5 12 22 12 22Z" />
+          <circle cx="12" cy="9.5" r="2.4" />
+        </symbol>
+        <symbol
+          id="ic-wifi"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M2 8.5a16 16 0 0 1 20 0" />
+          <path d="M5.5 12.5a11 11 0 0 1 13 0" />
+          <path d="M9 16.5a6 6 0 0 1 6 0" />
+          <circle cx="12" cy="20" r="1" fill="currentColor" stroke="none" />
+        </symbol>
+        <symbol
+          id="ic-parking"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <rect x="4" y="3" width="16" height="18" rx="3" />
+          <path d="M9.5 16V8h3.2a2.6 2.6 0 1 1 0 5.2H9.5" />
+        </symbol>
+        <symbol
+          id="ic-ski"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M3 20 20 6" />
+          <path d="M8 20 20 11" />
+          <circle cx="6" cy="6" r="2" />
+        </symbol>
+        <symbol
+          id="ic-balcony"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M3 10h18M3 10v10M21 10v10M3 20h18" />
+          <path d="M7 10V6a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v4" />
+        </symbol>
+        <symbol
+          id="ic-kitchen"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M4 3v8a3 3 0 0 0 3 3v7" />
+          <path d="M4 3v5h3M7 3v8" />
+          <path d="M14 3c0 4-2 5-2 8s1 4 2 4 2-1 2-4-2-4-2-8Z" />
+          <path d="M14 15v6" />
+        </symbol>
+        <symbol
+          id="ic-bed"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6" />
+          <path d="M3 18v2M21 18v2" />
+          <path d="M3 13v-3a2 2 0 0 1 2-2h5v5" />
+        </symbol>
+        <symbol
+          id="ic-users"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="9" cy="8" r="3.2" />
+          <path d="M2.5 20a6.5 6.5 0 0 1 13 0" />
+          <circle cx="17.5" cy="9" r="2.6" />
+          <path d="M15.7 13a5.3 5.3 0 0 1 5.8 5.3" />
+        </symbol>
+        <symbol
+          id="ic-ruler"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <rect
+            x="3"
+            y="8"
+            width="18"
+            height="8"
+            rx="2"
+            transform="rotate(-10 12 12)"
+          />
+          <path d="M7 9.5 7.7 11.5M11 8.7 11.7 10.7M15 7.9 15.7 9.9" />
+        </symbol>
+        <symbol
+          id="ic-bath"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M4 12h16a0 0 0 0 1 0 0v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-2Z"
+          />
+          <path d="M7 12V6a2 2 0 0 1 3.2-1.6" />
+          <path d="M3 19v1M19 19v1" />
+        </symbol>
+        <symbol
+          id="ic-check"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M5 13l4 4L19 7" />
+        </symbol>
+        <symbol
+          id="ic-chevron"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M6 9l6 6 6-6" />
+        </symbol>
+        <symbol
+          id="ic-close"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M6 6l12 12M18 6 6 18" />
+        </symbol>
+        <symbol
+          id="ic-arrow-l"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M15 6l-6 6 6 6" />
+        </symbol>
+        <symbol
+          id="ic-arrow-r"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M9 6l6 6-6 6" />
+        </symbol>
+        <symbol
+          id="ic-menu"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M3 6h18M3 12h18M3 18h18" />
+        </symbol>
+        <symbol
+          id="ic-tv"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <rect x="3" y="5" width="18" height="12" rx="2" />
+          <path d="M8 21h8M12 17v4" />
+        </symbol>
+        <symbol
+          id="ic-tag"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M12.5 3H5a2 2 0 0 0-2 2v7.5a2 2 0 0 0 .6 1.4l9 9a2 2 0 0 0 2.8 0l6.1-6.1a2 2 0 0 0 0-2.8l-9-9Z"
+          />
+          <circle cx="8.5" cy="8.5" r="1.6" />
+        </symbol>
+        <symbol
+          id="ic-shield"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M12 3l7 3v6c0 5-3.4 8-7 9-3.6-1-7-4-7-9V6l7-3Z" />
+          <path d="m9 12 2 2 4-4" />
+        </symbol>
+        <symbol
+          id="ic-moon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z" />
+        </symbol>
+        <symbol
+          id="ic-clock"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="12" cy="12" r="9" />
+          <path d="M12 7v5l3.5 2" />
+        </symbol>
+        <symbol
+          id="ic-mail"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <rect x="3" y="5" width="18" height="14" rx="2.5" />
+          <path d="m4 7 8 6 8-6" />
+        </symbol>
+        <symbol
+          id="ic-whatsapp"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M7 18.5 3.5 20l1.6-3.8A8 8 0 1 1 11 20a8 8 0 0 1-4-1.1Z" />
+          <path
+            d="M9 10.3c0 2.6 2.4 5 5 5 .5 0 1-.4.9-.9l-.3-1.3c-.1-.4-.5-.6-.9-.5l-1 .3c-.9-.5-1.5-1.1-2-2l.3-1c.1-.4-.1-.8-.5-.9l-1.3-.3c-.5-.1-.9.4-.9.9 0 0-.3.9.7 1.7Z"
+            fill="currentColor"
+            stroke="none"
+          />
+        </symbol>
+        <symbol id="ic-fb" viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M14 9h3V5h-3c-2.2 0-4 1.8-4 4v2H8v4h2v6h4v-6h3l1-4h-4V9c0-.6.4-1 1-1Z"
+          />
+        </symbol>
+        <symbol
+          id="ic-ig"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+        >
+          <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+          <circle cx="12" cy="12" r="4" />
+          <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" />
+        </symbol>
+        <symbol
+          id="ic-tree"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M12 2 7 10h2l-4 6h5v4h4v-4h5l-4-6h2Z" />
+        </symbol>
+        <symbol id="ic-star" viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M12 2.5 14.6 9l6.9.5-5.3 4.5 1.7 6.7L12 17.1l-5.9 3.6 1.7-6.7L2.5 9.5 9.4 9Z"
+          />
+        </symbol>
+        <symbol
+          id="ic-sofa"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3" />
+          <path d="M3 11h18v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4Z" />
+          <path d="M4 17v3M20 17v3" />
+        </symbol>
+        <symbol
+          id="ic-fork"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M7 2v8a2 2 0 0 0 2 2v10M6 2v6M8 2v6M10 2v6M17 2c-2 1.5-2 4-2 6a2 2 0 0 0 2 2v12M17 2v10"
+          />
+        </symbol>
+        <symbol
+          id="ic-quad"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="6" cy="18" r="3" />
+          <circle cx="18" cy="18" r="3" />
+          <path d="M6 18h3l2-7h4l2 7h3M9 11h6M8 11 6.5 6h3M16 11l1.5-5h-3" />
+        </symbol>
+        <symbol
+          id="ic-sled"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M3 18c3-6 6-9 9-9s4 3 7 3M2 20h20M5 15v5M19 12v8" />
+        </symbol>
+        <symbol
+          id="ic-play"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          stroke="none"
+        >
+          <path d="M8 5.5v13l11-6.5-11-6.5Z" />
+        </symbol>
+        <symbol
+          id="ic-camera"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"
+          />
+          <circle cx="12" cy="13" r="3.5" />
+        </symbol>
+        <symbol
+          id="ic-key"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="8" cy="9" r="4" />
+          <path d="M11 12l9 9M16 17l3-3M18 19l2-2" />
+        </symbol>
+        <symbol
+          id="ic-grill"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M4 11h16M4 11a8 8 0 0 0 16 0M9 11V6M15 11V6M12 15v6M9 21h6"
+          />
+        </symbol>
+      </defs>
+    </svg>
+
+    <!-- ============ HEADER ============ -->
+    <header>
+      <div class="wrap topbar">
+        <a href="#top" class="logo">
+          <svg viewBox="0 0 48 48" fill="none">
+            <path
+              d="M4 36 16 14 22 24 27 17 44 36Z"
+              stroke="#c89a52"
+              stroke-width="2.4"
+              stroke-linejoin="round"
+              fill="none"
+            />
+            <circle cx="16" cy="12" r="2" fill="#c89a52" />
+          </svg>
+          <div class="logo-text">
+            <b>4 Seasons</b>
+            <span>Vlašić Lux Apartments</span>
+          </div>
+        </a>
+        <nav class="mainnav">
+          <a href="#pocetna" data-bs="Početna" data-en="Home">Početna</a>
+          <a href="#sobe" data-bs="Apartman" data-en="Apartment">Apartman</a>
+          <a href="#galerija" data-bs="Galerija" data-en="Gallery">Galerija</a>
+          <a href="#ponude" data-bs="Ponude" data-en="Offers">Ponude</a>
+          <a href="#lokacija" data-bs="Lokacija" data-en="Location">Lokacija</a>
+          <a href="#kontakt" data-bs="Kontakt" data-en="Contact">Kontakt</a>
+        </nav>
+        <div class="head-actions">
+          <div class="head-phone">
+            <svg><use href="#ic-phone" /></svg>
+            <a href="tel:+38762313520" id="headPhone">+387 62 313 520</a>
+          </div>
+          <div class="lang-switch">
+            <button class="active" data-lang="bs">BOS</button>
+            <button data-lang="en">ENG</button>
+          </div>
+          <a
+            href="#pocetna"
+            class="btn btn-navy"
+            data-bs="Rezervišite"
+            data-en="Book now"
+            >Rezervišite</a
+          >
+        </div>
+        <button class="burger" id="burgerBtn">
+          <svg><use href="#ic-menu" /></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <button class="mclose" id="mcloseBtn">
+        <svg><use href="#ic-close" /></svg>
+      </button>
+      <a href="#pocetna" data-bs="Početna" data-en="Home">Početna</a>
+      <a href="#sobe" data-bs="Apartman" data-en="Apartment">Apartman</a>
+      <a href="#galerija" data-bs="Galerija" data-en="Gallery">Galerija</a>
+      <a href="#ponude" data-bs="Ponude" data-en="Offers">Ponude</a>
+      <a href="#lokacija" data-bs="Lokacija" data-en="Location">Lokacija</a>
+      <a href="#kontakt" data-bs="Kontakt" data-en="Contact">Kontakt</a>
+      <div class="mlang">
+        <button class="active" data-lang="bs">BOS</button>
+        <button data-lang="en">ENG</button>
+      </div>
+    </div>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="pocetna" style="padding: 0">
+      <div class="hero-bg">
+        <img
+          src="images/hero-zima.jpg"
+          alt="4 Seasons Vlašić Lux Apartments zimi"
+        />
+      </div>
+      <div class="wrap hero-inner">
+        <div class="hero-badge">
+          <svg><use href="#ic-star" /></svg>
+          <span
+            data-bs="9,0 / 10 — Izvanredno, 19 recenzija"
+            data-en="9.0 / 10 — Excellent, 19 reviews"
+            >9,0 / 10 — Izvanredno, 19 recenzija</span
+          >
+        </div>
+        <h1 data-bs-html="true">
+          <span data-bs="Vaš planinski dom na " data-en="Your mountain home on "
+            >Vaš planinski dom na </span
+          ><em data-bs="Vlašiću" data-en="Vlašić">Vlašiću</em>
+        </h1>
+        <p
+          class="lead"
+          data-bs="Udobni apartmani sa pogledom na planine, 70 m od FIS žičare. Dnevni boravak sa trpezarijom, spavaća soba, potpuno opremljena kuhinja, balkon i sve pogodnosti za nezaboravan odmor na planini."
+          data-en="Comfortable apartments with mountain views, 70 m from the FIS ski lift. Living room with dining area, bedroom, fully equipped kitchen, balcony and everything you need for a perfect mountain stay."
+        >
+          Udobni apartmani sa pogledom na planine, 70 m od FIS žičare. Dnevni
+          boravak sa trpezarijom, spavaća soba, potpuno opremljena kuhinja,
+          balkon i sve pogodnosti za nezaboravan odmor na planini.
+        </p>
+        <div class="hero-stats">
+          <div>
+            <svg><use href="#ic-pin" /></svg
+            ><span data-bs="Šišava bb, Vlašić" data-en="Šišava bb, Vlašić"
+              >Šišava bb, Vlašić</span
+            >
+          </div>
+          <div>
+            <svg><use href="#ic-ski" /></svg
+            ><span
+              data-bs="Na manje od 100 m FIS žičara, ski staza Markovac i sankališta"
+              data-en="Under 100 m to the FIS ski lift, Markovac slope and sledding hill"
+              >Na manje od 100 m FIS žičara, ski staza Markovac i
+              sankališta</span
+            >
+          </div>
+          <div>
+            <svg><use href="#ic-wifi" /></svg
+            ><span data-bs="Besplatan WiFi" data-en="Free WiFi"
+              >Besplatan WiFi</span
+            >
+          </div>
+          <div>
+            <svg><use href="#ic-parking" /></svg
+            ><span data-bs="Besplatno parkiralište" data-en="Free parking"
+              >Besplatno parkiralište</span
+            >
+          </div>
+          <div>
+            <svg><use href="#ic-tv" /></svg
+            ><span
+              data-bs="Kablovska TV — 250+ kanala"
+              data-en="Cable TV — 250+ channels"
+              >Kablovska TV — 250+ kanala</span
+            >
+          </div>
+          <div>
+            <svg><use href="#ic-fork" /></svg
+            ><span
+              data-bs="Blizina restorana i šetnica"
+              data-en="Close to restaurants and walking trails"
+              >Blizina restorana i šetnica</span
+            >
+          </div>
+        </div>
+
+        <div class="book-card">
+          <div class="book-grid">
+            <div class="field">
+              <label data-bs="Dolazak" data-en="Check-in">Dolazak</label>
+              <div class="input-wrap">
+                <svg><use href="#ic-clock" /></svg
+                ><input type="date" id="checkin" />
+              </div>
+            </div>
+            <div class="field">
+              <label data-bs="Odlazak" data-en="Check-out">Odlazak</label>
+              <div class="input-wrap">
+                <svg><use href="#ic-clock" /></svg
+                ><input type="date" id="checkout" />
+              </div>
+            </div>
+            <div class="field">
+              <label data-bs="Gosti" data-en="Guests">Gosti</label>
+              <div class="input-wrap" style="justify-content: space-between">
+                <div class="guests-combo">
+                  <span class="glabel" data-bs="Odrasli" data-en="Adults"
+                    >Odrasli</span
+                  >
+                  <div class="stepper">
+                    <button type="button" data-step="adults" data-dir="-1">
+                      −</button
+                    ><span class="count" id="adultsCount">2</span
+                    ><button type="button" data-step="adults" data-dir="1">
+                      +
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button
+              class="btn btn-gold"
+              id="checkBtn"
+              data-bs="Provjeri dostupnost"
+              data-en="Check availability"
+            >
+              Provjeri dostupnost
+            </button>
+          </div>
+          <div
+            style="display: flex; gap: 18px; margin-top: 14px; flex-wrap: wrap"
+          >
+            <div class="guests-combo">
+              <span class="glabel" data-bs="Djeca" data-en="Children"
+                >Djeca</span
+              >
+              <div class="stepper">
+                <button type="button" data-step="children" data-dir="-1">
+                  −</button
+                ><span class="count" id="childrenCount">0</span
+                ><button type="button" data-step="children" data-dir="1">
+                  +
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="book-note">
+            <svg><use href="#ic-shield" /></svg>
+            <span
+              data-bs='Objekat nema vlastiti online sistem rezervacija — klikom na „Provjeri dostupnost" bićete preusmjereni na zvaničnu stranicu apartmana na Booking.com sa odabranim datumima i brojem gostiju.'
+              data-en="This property has no online booking system of its own — clicking “Check availability” redirects you to the apartment's official Booking.com page with your selected dates and number of guests."
+              >Objekat nema vlastiti online sistem rezervacija — klikom na
+              „Provjeri dostupnost" bićete preusmjereni na zvaničnu stranicu
+              apartmana na Booking.com sa odabranim datumima i brojem
+              gostiju.</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ADVANTAGES ============ -->
+    <section class="advantages">
+      <div class="wrap">
+        <div class="section-head center">
+          <div class="eyebrow">
+            <svg><use href="#ic-mountain" /></svg
+            ><span data-bs="Zašto mi" data-en="Why us">Zašto mi</span>
+          </div>
+          <h2
+            class="sec-title"
+            data-bs="Sve što vam treba za planinski odmor"
+            data-en="Everything you need for a mountain holiday"
+          >
+            Sve što vam treba za planinski odmor
+          </h2>
+        </div>
+        <div class="adv-grid">
+          <div class="adv-card">
+            <div class="icon-wrap">
+              <svg><use href="#ic-ski" /></svg>
+            </div>
+            <h3 data-bs="Uz samu stazu" data-en="Right by the slope">
+              Uz samu stazu
+            </h3>
+            <p
+              data-bs="FIS žičara je udaljena svega 70 m, a staza Markovac koja vodi do centra Babanovca oko 100 m od apartmana."
+              data-en="The FIS ski lift is just 70 m away, and the Markovac slope leading to Babanovac center is around 100 m from the apartment."
+            >
+              FIS žičara je udaljena svega 70 m, a staza Markovac koja vodi do
+              centra Babanovca oko 100 m od apartmana.
+            </p>
+          </div>
+          <div class="adv-card">
+            <div class="icon-wrap">
+              <svg><use href="#ic-parking" /></svg>
+            </div>
+            <h3 data-bs="Besplatno parkiralište" data-en="Free parking">
+              Besplatno parkiralište
+            </h3>
+            <p
+              data-bs="Besplatan parking za naše goste lociran ispred objekta."
+              data-en="Free parking for our guests, located right in front of the property."
+            >
+              Besplatan parking za naše goste lociran ispred objekta.
+            </p>
+          </div>
+          <div class="adv-card">
+            <div class="icon-wrap">
+              <svg><use href="#ic-wifi" /></svg>
+            </div>
+            <h3 data-bs="Besplatan WiFi" data-en="Free WiFi">Besplatan WiFi</h3>
+            <p
+              data-bs="Bežični internet dostupan u cijelom apartmanu, bez dodatne naknade."
+              data-en="Wireless internet throughout the apartment, free of charge."
+            >
+              Bežični internet dostupan u cijelom apartmanu, bez dodatne
+              naknade.
+            </p>
+          </div>
+          <div class="adv-card">
+            <div class="icon-wrap">
+              <svg><use href="#ic-users" /></svg>
+            </div>
+            <h3
+              data-bs="2 apartmana, do 8 osoba"
+              data-en="2 apartments, up to 8 guests"
+            >
+              2 apartmana, do 8 osoba
+            </h3>
+            <p
+              data-bs="Dva identična apartmana koja se po potrebi mogu spojiti — idealno za veće porodice i grupe prijatelja."
+              data-en="Two identical apartments that can be combined on request — ideal for larger families and groups of friends."
+            >
+              Dva identična apartmana koja se po potrebi mogu spojiti — idealno
+              za veće porodice i grupe prijatelja.
+            </p>
+          </div>
+          <div class="adv-card">
+            <div class="icon-wrap">
+              <svg><use href="#ic-balcony" /></svg>
+            </div>
+            <h3
+              data-bs="Balkon i pogled na planine"
+              data-en="Balcony and mountain view"
+            >
+              Balkon i pogled na planine
+            </h3>
+            <p
+              data-bs="Balkon južne orijentacije sa pogledom na vrt i okolne planine Vlašića."
+              data-en="South-facing balcony with a view of the garden and the surrounding Vlašić mountains."
+            >
+              Balkon južne orijentacije sa pogledom na vrt i okolne planine
+              Vlašića.
+            </p>
+          </div>
+          <div class="adv-card">
+            <div class="icon-wrap">
+              <svg><use href="#ic-kitchen" /></svg>
+            </div>
+            <h3 data-bs="Vlastita kuhinja" data-en="Private kitchen">
+              Vlastita kuhinja
+            </h3>
+            <p
+              data-bs="Potpuno opremljena kuhinja sa mašinom za suđe, mikrovalnom, frižiderom i svim potrepštinama."
+              data-en="Fully equipped kitchen with dishwasher, microwave, fridge and all essentials."
+            >
+              Potpuno opremljena kuhinja sa mašinom za suđe, mikrovalnom,
+              frižiderom i svim potrepštinama.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOBE I APARTMANI ============ -->
+    <section id="sobe">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">
+            <svg><use href="#ic-bed" /></svg
+            ><span data-bs="Smještaj" data-en="Accommodation">Smještaj</span>
+          </div>
+          <h2
+            class="sec-title"
+            data-bs="Sobe i apartmani"
+            data-en="Rooms &amp; apartments"
+          >
+            Sobe i apartmani
+          </h2>
+          <p
+            class="sec-sub"
+            data-bs="Dva identična, prostrana apartmana sa balkonom — svaki sa zasebnom spavaćom sobom, dnevnim boravkom, trpezarijom, toaletom, balkonom i potpuno opremljenom kuhinjom."
+            data-en="Two identical, spacious apartments with a balcony — each with a separate bedroom, living room, dining area, bathroom, balcony and a fully equipped kitchen."
+          >
+            Dva identična, prostrana apartmana sa balkonom — svaki sa zasebnom
+            spavaćom sobom, dnevnim boravkom, trpezarijom, toaletom, balkonom i
+            potpuno opremljenom kuhinjom.
+          </p>
+        </div>
+        <div class="rooms-grid">
+          <div class="room-card">
+            <div class="room-photos">
+              <img
+                src="images/soba-krevet1.jpg"
+                alt="Spavaća soba, Apartman s balkonom"
+              />
+              <div class="stack">
+                <img
+                  src="images/kuhinja1.jpg"
+                  alt="Kuhinja, Apartman s balkonom"
+                />
+                <img
+                  src="images/kupaonica1.jpg"
+                  alt="Kupaonica, Apartman s balkonom"
+                />
+              </div>
+            </div>
+            <div class="room-body">
+              <h3
+                data-bs="Apartman s balkonom"
+                data-en="Apartment with balcony"
+              >
+                Apartman s balkonom
+              </h3>
+              <div
+                class="room-tagline"
+                data-bs="40 m² · Dostupna 2 identična apartmana"
+                data-en="40 m² · 2 identical apartments available"
+              >
+                40 m² · Dostupna 2 identična apartmana
+              </div>
+              <p
+                class="room-desc"
+                data-bs="Dnevni boravak sa trpezarijom i kuhinjom, odvojena spavaća soba sa bračnim krevetom, kupaonica sa tuš kabinom i balkon južne orijentacije s pogledom na vrt i planine."
+                data-en="Living room with dining area and kitchen, a separate bedroom with a double bed, bathroom with shower, and a south-facing balcony with garden and mountain views."
+              >
+                Dnevni boravak sa trpezarijom i kuhinjom, odvojena spavaća soba
+                sa bračnim krevetom, kupaonica sa tuš kabinom i balkon južne
+                orijentacije s pogledom na vrt i planine.
+              </p>
+              <div class="room-specs">
+                <div>
+                  <svg><use href="#ic-ruler" /></svg> 40 m²
+                </div>
+                <div>
+                  <svg><use href="#ic-users" /></svg>
+                  <span data-bs="do 4 osobe" data-en="up to 4 guests"
+                    >do 4 osobe</span
+                  >
+                </div>
+                <div>
+                  <svg><use href="#ic-bed" /></svg>
+                  <span data-bs="bračni krevet" data-en="double bed"
+                    >bračni krevet</span
+                  >
+                </div>
+                <div>
+                  <svg><use href="#ic-sofa" /></svg>
+                  <span data-bs="kauč na razvlačenje" data-en="sofa bed"
+                    >kauč na razvlačenje</span
+                  >
+                </div>
+                <div>
+                  <svg><use href="#ic-balcony" /></svg>
+                  <span data-bs="balkon" data-en="balcony">balkon</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="room-card room-combo">
+            <div class="single-img">
+              <img
+                src="images/exterior-zgrada.jpg"
+                alt="Zgrada, 4 Seasons Vlašić Lux Apartments"
+              />
+            </div>
+            <div class="room-body">
+              <h3 data-bs="Kombinovani apartman" data-en="Combined apartment">
+                Kombinovani apartman
+              </h3>
+              <div
+                class="room-tagline"
+                data-bs="80 m² · Oba apartmana spojena"
+                data-en="80 m² · Both apartments combined"
+              >
+                80 m² · Oba apartmana spojena
+              </div>
+              <p
+                class="room-desc"
+                data-bs="Za veće grupe oba apartmana se mogu spojiti u jednu cjelinu ukupne površine 80 m² i kapaciteta do 8 odraslih osoba."
+                data-en="For larger groups, both apartments can be combined into one unit totalling 80 m², with capacity for up to 8 adults."
+              >
+                Za veće grupe oba apartmana se mogu spojiti u jednu cjelinu
+                ukupne površine 80 m² i kapaciteta do 8 odraslih osoba.
+              </p>
+              <div class="room-specs">
+                <div>
+                  <svg><use href="#ic-ruler" /></svg> 80 m²
+                </div>
+                <div>
+                  <svg><use href="#ic-users" /></svg>
+                  <span data-bs="do 8 osoba" data-en="up to 8 guests"
+                    >do 8 osoba</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="amenity-block">
+          <div>
+            <h3 data-bs="Sadržaj u apartmanu" data-en="What's in the apartment">
+              Sadržaj u apartmanu
+            </h3>
+            <p
+              data-bs="Gostima u apartmanu su besplatno na raspolaganju wifi internet i satelitska televizija sa preko 250 nacionalnih i internacionalnih TV i radio kanala. Apartman posjeduje i kompletno opremljenu kuhinju sa mašinom za suđe, mikrovalnom pećnicom, kuhalom za vodu, frižiderom (sa zamrzivačem), tosterom i svim ostalim potrebnim kuhinjskim priborom. Opremljen je i svim ostalim potrepštinama kao što su čista posteljina, ručnici i sredstva za čišćenje. Grijanje apartmana je na struju, a moguće je odložiti i skije, te ostalu zimsku, hiking ili biciklističku opremu. Besplatan parking je dostupan gostima i nalazi se ispred objekta. Pušenje cigareta kod kojih sagorijeva duhan dozvoljeno je samo na balkonu."
+              data-en="Guests have free wifi internet and satellite TV with over 250 national and international TV and radio channels at their disposal. The apartment also has a fully equipped kitchen with a dishwasher, microwave, kettle, fridge (with freezer), toaster and all other necessary kitchen utensils. It is also equipped with everything else you need, such as clean bed linen, towels and cleaning supplies. Heating is electric, and there is room to store skis and other winter, hiking or cycling gear. Free parking is available to guests in front of the property. Smoking of tobacco products is allowed only on the balcony."
+            >
+              Gostima u apartmanu su besplatno na raspolaganju wifi internet i
+              satelitska televizija sa preko 250 nacionalnih i internacionalnih
+              TV i radio kanala. Apartman posjeduje i kompletno opremljenu
+              kuhinju sa mašinom za suđe, mikrovalnom pećnicom, kuhalom za vodu,
+              frižiderom (sa zamrzivačem), tosterom i svim ostalim potrebnim
+              kuhinjskim priborom. Opremljen je i svim ostalim potrepštinama kao
+              što su čista posteljina, ručnici i sredstva za čišćenje. Grijanje
+              apartmana je na struju, a moguće je odložiti i skije, te ostalu
+              zimsku, hiking ili biciklističku opremu. Besplatan parking je
+              dostupan gostima i nalazi se ispred objekta. Pušenje cigareta kod
+              kojih sagorijeva duhan dozvoljeno je samo na balkonu.
+            </p>
+          </div>
+          <div>
+            <h3
+              data-bs="Ski oprema / vožnja quadovima / ostale pogodnosti"
+              data-en="Ski gear / quad rides / other perks"
+            >
+              Ski oprema / vožnja quadovima / ostale pogodnosti
+            </h3>
+            <ul class="amenity-perks">
+              <li>
+                <div class="icon-wrap">
+                  <svg><use href="#ic-parking" /></svg>
+                </div>
+                <span
+                  data-bs="Tokom cijele godine za goste je obezbijeđen besplatan parking ispred objekta."
+                  data-en="Free parking in front of the property is available to guests all year round."
+                  >Tokom cijele godine za goste je obezbijeđen besplatan parking
+                  ispred objekta.</span
+                >
+              </li>
+              <li>
+                <div class="icon-wrap">
+                  <svg><use href="#ic-ski" /></svg>
+                </div>
+                <span
+                  data-bs="Tokom zimske sezone moguće je unajmiti ski opremu u Ski Rent „Čarolija”, uz popust od 10% za naše goste."
+                  data-en="During the winter season you can rent ski gear at Ski Rent “Čarolija”, with a 10% discount for our guests."
+                  >Tokom zimske sezone moguće je unajmiti ski opremu u Ski Rent
+                  „Čarolija”, uz popust od 10% za naše goste.</span
+                >
+              </li>
+              <li>
+                <div class="icon-wrap">
+                  <svg><use href="#ic-quad" /></svg>
+                </div>
+                <span
+                  data-bs="Tokom cijele godine nudimo i iznajmljivanje quadova — javite nam broj osoba i termin, i mi organizujemo ostalo."
+                  data-en="All year round we also offer quad rentals — just tell us the number of people and the time, and we'll arrange the rest."
+                  >Tokom cijele godine nudimo i iznajmljivanje quadova — javite
+                  nam broj osoba i termin, i mi organizujemo ostalo.</span
+                >
+              </li>
+              <li>
+                <div class="icon-wrap">
+                  <svg><use href="#ic-grill" /></svg>
+                </div>
+                <span
+                  data-bs="Gostima je, uz prethodnu najavu, na raspolaganju i prenosivi roštilj."
+                  data-en="A portable grill is also available to guests, with advance notice."
+                  >Gostima je, uz prethodnu najavu, na raspolaganju i prenosivi
+                  roštilj.</span
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERIJA ============ -->
+    <section class="gallery" id="galerija">
+      <div class="wrap">
+        <div class="section-head center">
+          <div class="eyebrow">
+            <svg><use href="#ic-mountain" /></svg
+            ><span data-bs="Fotografije" data-en="Photos">Fotografije</span>
+          </div>
+          <h2 class="sec-title" data-bs="Galerija" data-en="Gallery">
+            Galerija
+          </h2>
+        </div>
+
+        <h3
+          class="gal-subhead"
+          data-bs="Galerija smještaja"
+          data-en="Apartment gallery"
+        >
+          Galerija smještaja
+        </h3>
+        <div class="gal-grid">
+          <figure class="big">
+            <img src="images/exterior-zgrada2.jpg" alt="Zgrada zimi" />
+          </figure>
+          <figure>
+            <img src="images/dnevni-boravak1.jpg" alt="Dnevni boravak" />
+          </figure>
+          <figure><img src="images/balkon.jpg" alt="Balkon" /></figure>
+          <figure><img src="images/kuhinja2.jpg" alt="Kuhinja" /></figure>
+          <figure>
+            <img src="images/soba-krevet2.jpg" alt="Spavaća soba" />
+          </figure>
+          <figure><img src="images/kupaonica2.jpg" alt="Kupaonica" /></figure>
+          <figure>
+            <img src="images/tv.jpg" alt="Dnevni boravak sa TV-om" />
+          </figure>
+          <figure><img src="images/dvoriste.jpg" alt="Dvorište" /></figure>
+          <figure><img src="images/trpezarija.jpg" alt="Trpezarija" /></figure>
+          <figure>
+            <img src="images/dnevni-boravak2.jpg" alt="Prostor za sjedenje" />
+          </figure>
+        </div>
+
+        <h3
+          class="gal-subhead"
+          data-bs="Galerija — Outdoor aktivnosti"
+          data-en="Outdoor activities gallery"
+        >
+          Galerija — Outdoor aktivnosti
+        </h3>
+        <div class="gal-grid">
+          <figure class="big">
+            <img
+              src="images/outdoor-staza-pogled.jpg"
+              alt="Pogled na ski stazu Markovac / Babanovac"
+            />
+          </figure>
+          <figure>
+            <img src="images/outdoor-quad-porodica.jpg" alt="Vožnja quadom" />
+          </figure>
+          <figure>
+            <img src="images/outdoor-sankanje.jpg" alt="Sankanje" />
+          </figure>
+          <figure>
+            <img src="images/outdoor-skijanje.jpg" alt="Skijanje u blizini" />
+          </figure>
+          <figure>
+            <img
+              src="images/outdoor-quad-grupa.jpg"
+              alt="Iznajmljivanje quadova"
+            />
+          </figure>
+          <figure>
+            <img
+              src="images/outdoor-quad-snijeg.jpg"
+              alt="Vožnja quadom po snijegu"
+            />
+          </figure>
+          <figure>
+            <img src="images/igraliste.jpg" alt="Dječje igralište" />
+          </figure>
+          <figure class="big">
+            <img src="images/priroda2.jpg" alt="Priroda u blizini apartmana" />
+          </figure>
+          <figure>
+            <img src="images/priroda3.jpg" alt="Priroda, Vlašić" />
+          </figure>
+        </div>
+
+        <div class="video-block">
+          <h3
+            class="gal-subhead"
+            data-bs="Video apartmana"
+            data-en="Apartment video"
+          >
+            Video apartmana
+          </h3>
+          <div class="video-grid">
+            <a
+              class="video-card"
+              href="https://www.youtube.com/shorts/WZXPxRzbWaI"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="images/dnevni-boravak1.jpg"
+                alt="Video obilazak — apartman 2"
+              />
+              <div class="play-btn">
+                <svg><use href="#ic-play" /></svg>
+              </div>
+              <span
+                data-bs="Obilazak apartmana — video 2"
+                data-en="Apartment walkthrough — video 2"
+                >Obilazak apartmana — video 2</span
+              >
+            </a>
+            <a
+              class="video-card"
+              href="https://www.youtube.com/shorts/Yj7zLfUICnM"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="images/kuhinja1.jpg"
+                alt="Video obilazak — apartman 3"
+              />
+              <div class="play-btn">
+                <svg><use href="#ic-play" /></svg>
+              </div>
+              <span
+                data-bs="Obilazak apartmana — video 3"
+                data-en="Apartment walkthrough — video 3"
+                >Obilazak apartmana — video 3</span
+              >
+            </a>
+          </div>
+          <p class="sec-sub" style="margin-top: 18px">
+            <span
+              data-bs="Klikom na video otvara se naš YouTube kanal u novom prozoru. Uživo snimak Vlašića (Babanovac i skijalište) pogledajte na "
+              data-en="Clicking a video opens our YouTube channel in a new window. Watch Vlašić live (Babanovac and the ski resort) at "
+              >Klikom na video otvara se naš YouTube kanal u novom prozoru.
+              Uživo snimak Vlašića (Babanovac i skijalište) pogledajte na </span
+            ><a
+              href="https://vlasic.ba/live-kamere"
+              target="_blank"
+              rel="noopener"
+              data-bs="Vlašić live kamere"
+              data-en="Vlašić live cameras"
+              >Vlašić live kamere</a
+            >.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="lightbox" id="lightbox">
+      <button id="lbClose">
+        <svg><use href="#ic-close" /></svg>
+      </button>
+      <button class="lb-nav lb-prev" id="lbPrev">
+        <svg><use href="#ic-arrow-l" /></svg>
+      </button>
+      <img id="lbImg" src="" alt="" />
+      <button class="lb-nav lb-next" id="lbNext">
+        <svg><use href="#ic-arrow-r" /></svg>
+      </button>
+    </div>
+
+    <!-- ============ SPECIJALNE PONUDE ============ -->
+    <section id="ponude">
+      <div class="wrap">
+        <div class="section-head center">
+          <div class="eyebrow">
+            <svg><use href="#ic-tag" /></svg
+            ><span data-bs="Uštedite" data-en="Save more">Uštedite</span>
+          </div>
+          <h2
+            class="sec-title"
+            data-bs="Specijalne ponude"
+            data-en="Special offers"
+          >
+            Specijalne ponude
+          </h2>
+          <p
+            class="sec-sub"
+            style="margin: 14px auto 0; text-align: center"
+            data-bs="Trenutne popuste i pogodnosti najbolje je provjeriti direktno — cijene i akcije se mijenjaju u zavisnosti od datuma i dužine boravka."
+            data-en="Current discounts and deals are best checked directly — prices and promotions vary by date and length of stay."
+          >
+            Trenutne popuste i pogodnosti najbolje je provjeriti direktno —
+            cijene i akcije se mijenjaju u zavisnosti od datuma i dužine
+            boravka.
+          </p>
+        </div>
+        <div class="offers-grid">
+          <div class="offer-card gold">
+            <div class="icon-wrap">
+              <svg><use href="#ic-moon" /></svg>
+            </div>
+            <h3
+              data-bs="Pogodnost za duži boravak"
+              data-en="Longer-stay benefit"
+            >
+              Pogodnost za duži boravak
+            </h3>
+            <p
+              data-bs="Apartman je posebno povoljan za boravke od 3 i više noćenja — pitajte za najbolju cijenu za Vaš termin."
+              data-en="The apartment is especially good value for stays of 3 nights or more — ask for the best rate for your dates."
+            >
+              Apartman je posebno povoljan za boravke od 3 i više noćenja —
+              pitajte za najbolju cijenu za Vaš termin.
+            </p>
+          </div>
+          <div class="offer-card">
+            <div class="icon-wrap">
+              <svg><use href="#ic-shield" /></svg>
+            </div>
+            <h3
+              data-bs="Garancija najbolje cijene"
+              data-en="Best price guarantee"
+            >
+              Garancija najbolje cijene
+            </h3>
+            <p
+              data-bs="Rezervacijom putem Booking.com profila objekta razlika u cijeni se nadoknađuje ukoliko pronađete nižu cijenu na drugom mjestu."
+              data-en="When booking through the property's Booking.com page, any price difference is refunded if you find a lower price elsewhere."
+            >
+              Rezervacijom putem Booking.com profila objekta razlika u cijeni se
+              nadoknađuje ukoliko pronađete nižu cijenu na drugom mjestu.
+            </p>
+          </div>
+          <div class="offer-card alt">
+            <div class="icon-wrap">
+              <svg><use href="#ic-phone" /></svg>
+            </div>
+            <h3
+              data-bs="Direktan upit, bolja ponuda"
+              data-en="Direct inquiry, better offer"
+            >
+              Direktan upit, bolja ponuda
+            </h3>
+            <p
+              data-bs="Za grupne rezervacije, duže boravke ili spajanje oba apartmana kontaktirajte nas direktno za personaliziranu ponudu."
+              data-en="For group bookings, longer stays, or combining both apartments, contact us directly for a tailored offer."
+            >
+              Za grupne rezervacije, duže boravke ili spajanje oba apartmana
+              kontaktirajte nas direktno za personaliziranu ponudu.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOKACIJA ============ -->
+    <section class="advantages" id="lokacija">
+      <div class="wrap">
+        <div class="loc-grid">
+          <div>
+            <div class="eyebrow">
+              <svg><use href="#ic-pin" /></svg
+              ><span data-bs="Gdje se nalazimo" data-en="Where we are"
+                >Gdje se nalazimo</span
+              >
+            </div>
+            <h2 class="sec-title" data-bs="Lokacija" data-en="Location">
+              Lokacija
+            </h2>
+            <p
+              class="sec-sub"
+              data-bs="Šišava bb, 72286 Vlašić, Bosna i Hercegovina — u samom srcu planine, uz najpopularnije skijaške staze."
+              data-en="Šišava bb, 72286 Vlašić, Bosnia and Herzegovina — right in the heart of the mountain, next to the most popular ski slopes."
+            >
+              Šišava bb, 72286 Vlašić, Bosna i Hercegovina — u samom srcu
+              planine, uz najpopularnije skijaške staze.
+            </p>
+            <p
+              class="loc-desc"
+              data-bs="Nalazimo se na najatraktivnijem i najljepšem dijelu planine Vlašić, okruženi prirodom, ski stazama, šetnicama i mnogim zabavnim sadržajima, na idealnih 1300 metara nadmorske visine. Locirani smo svega 100 metara od jedne od glavnih skijaških staza na Vlašiću „Markovac”, kojom se dolazi do centra Babanovac, i isto toliko metara od poznatog restorana bosanske i internacionalne hrane „Planinska kuća Vlašić, Kod Seje”. U krugu od 150 metara od objekta nalaze se i restorani „Eko Fis” i „Čarolija”, adrenalinski parkovi za djecu i odrasle, mali ZOO, sportski tereni (tenis, košarka, mali fudbal, odbojka, rukomet...), dječiji park, sankališta, prodavnica, kao i indoor zabavne aktivnosti: bilijar, stoni tenis, pikado, zatvoreni bazen i fitnes sala. FIS skijalište sa polaznom stanicom ski lifta (trosjeda) udaljeno je svega 70 metara od apartmana, a tu je i dječija ski staza za učenje, sa „čarobnom” trakom za vuču."
+              data-en="We are located in the most attractive and beautiful part of Mount Vlašić, surrounded by nature, ski slopes, walking trails and many fun activities, at an ideal altitude of 1300 metres. We are just 100 metres from one of the main ski slopes on Vlašić, “Markovac”, which leads to the Babanovac centre, and the same distance from the well-known Bosnian and international restaurant “Planinska kuća Vlašić, Kod Seje”. Within 150 metres of the property are also the restaurants “Eko Fis” and “Čarolija”, adrenaline parks for children and adults, a small zoo, sports courts (tennis, basketball, 5-a-side football, volleyball, handball...), a children's playground, sledding hills, a shop, and indoor activities: billiards, table tennis, darts, an indoor pool and a fitness room. The FIS ski area with its chairlift base station is just 70 metres from the apartment, along with a children's learning slope with a “magic carpet” tow."
+            >
+              Nalazimo se na najatraktivnijem i najljepšem dijelu planine
+              Vlašić, okruženi prirodom, ski stazama, šetnicama i mnogim
+              zabavnim sadržajima, na idealnih 1300 metara nadmorske visine.
+              Locirani smo svega 100 metara od jedne od glavnih skijaških staza
+              na Vlašiću „Markovac”, kojom se dolazi do centra Babanovac, i isto
+              toliko metara od poznatog restorana bosanske i internacionalne
+              hrane „Planinska kuća Vlašić, Kod Seje”. U krugu od 150 metara od
+              objekta nalaze se i restorani „Eko Fis” i „Čarolija”, adrenalinski
+              parkovi za djecu i odrasle, mali ZOO, sportski tereni (tenis,
+              košarka, mali fudbal, odbojka, rukomet...), dječiji park,
+              sankališta, prodavnica, kao i indoor zabavne aktivnosti: bilijar,
+              stoni tenis, pikado, zatvoreni bazen i fitnes sala. FIS skijalište
+              sa polaznom stanicom ski lifta (trosjeda) udaljeno je svega 70
+              metara od apartmana, a tu je i dječija ski staza za učenje, sa
+              „čarobnom” trakom za vuču.
+            </p>
+            <div class="loc-list">
+              <div class="loc-item">
+                <div class="icon-wrap">
+                  <svg><use href="#ic-ski" /></svg>
+                </div>
+                <div>
+                  <b data-bs="FIS žičara" data-en="FIS ski lift">FIS žičara</b
+                  ><span
+                    data-bs="70 m od apartmana, uz dječiju stazu za učenje"
+                    data-en="70 m from the apartment, next to the children's learning slope"
+                    >70 m od apartmana, uz dječiju stazu za učenje</span
+                  >
+                </div>
+              </div>
+              <div class="loc-item">
+                <div class="icon-wrap">
+                  <svg><use href="#ic-mountain" /></svg>
+                </div>
+                <div>
+                  <b
+                    data-bs="Staza Markovac / Babanovac"
+                    data-en="Markovac slope / Babanovac"
+                    >Staza Markovac / Babanovac</b
+                  ><span
+                    data-bs="≈100 m od apartmana"
+                    data-en="≈100 m from the apartment"
+                    >≈100 m od apartmana</span
+                  >
+                </div>
+              </div>
+              <div class="loc-item">
+                <div class="icon-wrap">
+                  <svg><use href="#ic-tag" /></svg>
+                </div>
+                <div>
+                  <b
+                    data-bs="Planinska kuća Vlašić, Kod Seje"
+                    data-en="Planinska kuća Vlašić, Kod Seje"
+                    >Planinska kuća Vlašić, Kod Seje</b
+                  ><span
+                    data-bs="≈100 m od apartmana"
+                    data-en="≈100 m from the apartment"
+                    >≈100 m od apartmana</span
+                  >
+                </div>
+              </div>
+              <div class="loc-item">
+                <div class="icon-wrap">
+                  <svg><use href="#ic-tag" /></svg>
+                </div>
+                <div>
+                  <b data-bs="Restoran Čarolija" data-en="Restaurant Čarolija"
+                    >Restoran Čarolija</b
+                  ><span>150 m</span>
+                </div>
+              </div>
+              <div class="loc-item">
+                <div class="icon-wrap">
+                  <svg><use href="#ic-tree" /></svg>
+                </div>
+                <div>
+                  <b
+                    data-bs="Vrh Paljenik (1933 m)"
+                    data-en="Paljenik peak (1933 m)"
+                    >Vrh Paljenik (1933 m)</b
+                  ><span>6 km</span>
+                </div>
+              </div>
+              <div class="loc-item">
+                <div class="icon-wrap">
+                  <svg><use href="#ic-parking" /></svg>
+                </div>
+                <div>
+                  <b data-bs="Aerodrom Sarajevo" data-en="Sarajevo Airport"
+                    >Aerodrom Sarajevo</b
+                  ><span>102 km</span>
+                </div>
+              </div>
+              <div class="loc-item">
+                <div class="icon-wrap">
+                  <svg><use href="#ic-parking" /></svg>
+                </div>
+                <div>
+                  <b data-bs="Aerodrom Banja Luka" data-en="Banja Luka Airport"
+                    >Aerodrom Banja Luka</b
+                  ><span>111 km</span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="book-note"
+              style="
+                margin-top: 22px;
+                background: #fff;
+                padding: 16px 18px;
+                border-radius: 14px;
+                box-shadow: var(--shadow);
+              "
+            >
+              <svg><use href="#ic-shield" /></svg>
+              <span
+                data-bs="Napomena za goste koji borave na Vlašiću tokom zimske ski sezone: zabranjen je prelazak auta preko glavne ski staze u vremenu od 9:00 do 16:00 sati."
+                data-en="Note for guests staying on Vlašić during the winter ski season: cars may not cross the main ski slope between 9:00 AM and 4:00 PM."
+                >Napomena za goste koji borave na Vlašiću tokom zimske ski
+                sezone: zabranjen je prelazak auta preko glavne ski staze u
+                vremenu od 9:00 do 16:00 sati.</span
+              >
+            </div>
+          </div>
+          <div class="map-wrap">
+            <svg
+              viewBox="0 0 600 440"
+              style="width: 100%; height: 100%; display: block"
+              preserveAspectRatio="xMidYMid slice"
+            >
+              <defs>
+                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#9fc9d6" />
+                  <stop offset="100%" stop-color="#e9f1e6" />
+                </linearGradient>
+              </defs>
+              <rect width="600" height="440" fill="url(#skyGrad)" />
+              <path
+                d="M-20 300 L90 170 L160 260 L230 150 L300 290 L360 200 L430 300 L500 190 L620 300 L620 440 L-20 440 Z"
+                fill="#2f4a3c"
+                opacity="0.9"
+              />
+              <path
+                d="M-20 340 L70 240 L150 320 L250 230 L340 330 L420 250 L520 340 L620 270 L620 440 L-20 440 Z"
+                fill="#24402f"
+              />
+              <path
+                d="M90 170 L160 260 L120 260 Z M230 150 L300 290 L260 230 Z M430 300 L500 190 L470 250 Z"
+                fill="#fff"
+                opacity="0.85"
+              />
+              <g transform="translate(300,185)">
+                <path
+                  d="M0 -46 C26 -46 46 -26 46 0 C46 30 0 62 0 62 C0 62 -46 30 -46 0 C-46 -26 -26 -46 0 -46 Z"
+                  fill="#c89a52"
+                />
+                <circle cx="0" cy="-2" r="16" fill="#132330" />
+              </g>
+              <text
+                x="300"
+                y="400"
+                text-anchor="middle"
+                font-family="Poppins, sans-serif"
+                font-size="18"
+                fill="#132330"
+                font-weight="500"
+              >
+                Šišava bb, 72286 Vlašić
+              </text>
+            </svg>
+            <a
+              href="https://www.google.com/maps/place/?q=place_id:ChIJuwrwLFZRXkcRzQY8bTLxFJ4"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-navy"
+              style="
+                position: absolute;
+                left: 50%;
+                bottom: 24px;
+                transform: translateX(-50%);
+              "
+            >
+              <svg><use href="#ic-pin" /></svg
+              ><span
+                data-bs="Otvori u Google Maps"
+                data-en="Open in Google Maps"
+                >Otvori u Google Maps</span
+              >
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RECENZIJE ============ -->
+    <section>
+      <div class="wrap">
+        <div class="section-head center">
+          <div class="eyebrow">
+            <svg><use href="#ic-star" /></svg
+            ><span data-bs="Utisci gostiju" data-en="Guest reviews"
+              >Utisci gostiju</span
+            >
+          </div>
+          <h2
+            class="sec-title"
+            data-bs="9,0 / 10 — Izvanredno"
+            data-en="9.0 / 10 — Excellent"
+          >
+            9,0 / 10 — Izvanredno
+          </h2>
+          <p
+            class="sec-sub"
+            style="margin: 14px auto 0; text-align: center"
+            data-bs="Na osnovu 19 recenzija gostiju na Booking.com."
+            data-en="Based on 19 guest reviews on Booking.com."
+          >
+            Na osnovu 19 recenzija gostiju na Booking.com.
+          </p>
+        </div>
+        <div class="reviews">
+          <div class="review-card">
+            <div class="review-score">
+              9,0
+              <svg style="width: 14px; height: 14px">
+                <use href="#ic-star" />
+              </svg>
+            </div>
+            <p
+              class="txt"
+              data-bs="„Na lijepom mjestu, čisto i udobno. Ljubazan domaćin.”"
+              data-en="“A beautiful location, clean and comfortable. Friendly host.”"
+            >
+              „Na lijepom mjestu, čisto i udobno. Ljubazan domaćin.”
+            </p>
+            <div class="review-who">
+              <span>Emina</span
+              ><span
+                data-bs="Bosna i Hercegovina"
+                data-en="Bosnia and Herzegovina"
+                >Bosna i Hercegovina</span
+              >
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-score">
+              9,0
+              <svg style="width: 14px; height: 14px">
+                <use href="#ic-star" />
+              </svg>
+            </div>
+            <p
+              class="txt"
+              data-bs="„Apartman je bio dovoljno velik za cijelu moju porodicu. Komforni kreveti, kuhinja sa svim uređajima koje trebate.”"
+              data-en="“The apartment was spacious enough for my whole family. Comfortable beds, a kitchen with all the appliances you need.”"
+            >
+              „Apartman je bio dovoljno velik za cijelu moju porodicu. Komforni
+              kreveti, kuhinja sa svim uređajima koje trebate.”
+            </p>
+            <div class="review-who">
+              <span>Kenan</span
+              ><span
+                data-bs="Bosna i Hercegovina"
+                data-en="Bosnia and Herzegovina"
+                >Bosna i Hercegovina</span
+              >
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-score">
+              9,0
+              <svg style="width: 14px; height: 14px">
+                <use href="#ic-star" />
+              </svg>
+            </div>
+            <p
+              class="txt"
+              data-bs="„Veoma komforan, čist i lijepo održavan apartman. Nalazi se na najljepšem dijelu Vlašića.”"
+              data-en="“A very comfortable, clean and well-kept apartment. Located in the most beautiful part of Vlašić.”"
+            >
+              „Veoma komforan, čist i lijepo održavan apartman. Nalazi se na
+              najljepšem dijelu Vlašića.”
+            </p>
+            <div class="review-who">
+              <span>Amar</span
+              ><span
+                data-bs="Bosna i Hercegovina"
+                data-en="Bosnia and Herzegovina"
+                >Bosna i Hercegovina</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq" id="faq">
+      <div class="wrap">
+        <div class="section-head center">
+          <div class="eyebrow">
+            <svg><use href="#ic-check" /></svg
+            ><span data-bs="Pitanja i odgovori" data-en="FAQ"
+              >Pitanja i odgovori</span
+            >
+          </div>
+          <h2
+            class="sec-title"
+            data-bs="Česta pitanja"
+            data-en="Frequently asked questions"
+          >
+            Česta pitanja
+          </h2>
+        </div>
+        <div class="faq-list" id="faqList">
+          <div class="faq-item open">
+            <div class="faq-q">
+              <span
+                data-bs="Koje je vrijeme prijave i odjave?"
+                data-en="What are the check-in and check-out times?"
+                >Koje je vrijeme prijave i odjave?</span
+              ><svg><use href="#ic-chevron" /></svg>
+            </div>
+            <div class="faq-a">
+              <p
+                data-bs="Prijava (check-in) je moguća od 15:00h — nema utvrđenog roka za prijavu jer je dostupan key locker (pretinac za ključeve) za samostalan ulazak u bilo koje doba dana. Odjava (check-out) je do 11:00h."
+                data-en="Check-in is possible from 3:00 PM — there is no fixed deadline, as a key locker is available for self check-in at any time of day. Check-out is until 11:00 AM."
+              >
+                Prijava (check-in) je moguća od 15:00h — nema utvrđenog roka za
+                prijavu jer je dostupan key locker (pretinac za ključeve) za
+                samostalan ulazak u bilo koje doba dana. Odjava (check-out) je
+                do 11:00h.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">
+              <span
+                data-bs="Na koji način ulazimo u apartman?"
+                data-en="How do we enter the apartment?"
+                >Na koji način ulazimo u apartman?</span
+              ><svg><use href="#ic-chevron" /></svg>
+            </div>
+            <div class="faq-a">
+              <p
+                data-bs="U apartman ulazite preko šifre i pretinca za ključeve (key locker). Upute i lozinku za ulazak dobijate od domaćina prije dolaska. U slučaju potrebe, na usluzi gostima je i naš kućepazitelj Eldar."
+                data-en="You enter the apartment using a code and a key locker. You will receive the entry instructions and code from the host before arrival. If you need anything, our caretaker Eldar is also at your service."
+              >
+                U apartman ulazite preko šifre i pretinca za ključeve (key
+                locker). Upute i lozinku za ulazak dobijate od domaćina prije
+                dolaska. U slučaju potrebe, na usluzi gostima je i naš
+                kućepazitelj Eldar.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">
+              <span
+                data-bs="Da li je doručak uključen?"
+                data-en="Is breakfast included?"
+                >Da li je doručak uključen?</span
+              ><svg><use href="#ic-chevron" /></svg>
+            </div>
+            <div class="faq-a">
+              <p
+                data-bs="Doručak nije uključen. Svaki apartman ima potpuno opremljenu kuhinju za samostalnu pripremu obroka, a sve u blizini (do 150 metara) nalaze se restorani „Planinska kuća Vlašić, Kod Seje”, „Eko Fis” i „Čarolija”."
+                data-en="Breakfast is not included. Each apartment has a fully equipped kitchen for self-catering, and nearby (within 150 metres) are the restaurants “Planinska kuća Vlašić, Kod Seje”, “Eko Fis” and “Čarolija”."
+              >
+                Doručak nije uključen. Svaki apartman ima potpuno opremljenu
+                kuhinju za samostalnu pripremu obroka, a sve u blizini (do 150
+                metara) nalaze se restorani „Planinska kuća Vlašić, Kod Seje”,
+                „Eko Fis” i „Čarolija”.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">
+              <span
+                data-bs="Da li je parking besplatan?"
+                data-en="Is parking free?"
+                >Da li je parking besplatan?</span
+              ><svg><use href="#ic-chevron" /></svg>
+            </div>
+            <div class="faq-a">
+              <p
+                data-bs="Da, besplatan parking za goste je lociran tik uz, odnosno ispred objekta, i nije potrebna rezervacija mjesta."
+                data-en="Yes, free parking for guests is located right next to, i.e. in front of, the property, and no reservation is required."
+              >
+                Da, besplatan parking za goste je lociran tik uz, odnosno ispred
+                objekta, i nije potrebna rezervacija mjesta.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">
+              <span
+                data-bs="Da li apartmani imaju internet?"
+                data-en="Do the apartments have internet?"
+                >Da li apartmani imaju internet?</span
+              ><svg><use href="#ic-chevron" /></svg>
+            </div>
+            <div class="faq-a">
+              <p
+                data-bs="Da, besplatan bežični internet (WiFi) dostupan je u cijelom objektu."
+                data-en="Yes, free wireless internet (WiFi) is available throughout the property."
+              >
+                Da, besplatan bežični internet (WiFi) dostupan je u cijelom
+                objektu.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">
+              <span
+                data-bs="Mogu li povesti kućnog ljubimca?"
+                data-en="Can I bring a pet?"
+                >Mogu li povesti kućnog ljubimca?</span
+              ><svg><use href="#ic-chevron" /></svg>
+            </div>
+            <div class="faq-a">
+              <p
+                data-bs="Da, uz prethodno odobrenje i ukoliko se radi o dresiranoj, čistoj i manjoj pasmini (do 9 kg)."
+                data-en="Yes, with prior approval, provided it is a trained, clean, smaller breed (up to 9 kg)."
+              >
+                Da, uz prethodno odobrenje i ukoliko se radi o dresiranoj,
+                čistoj i manjoj pasmini (do 9 kg).
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">
+              <span
+                data-bs="Da li su djeca dobrodošla?"
+                data-en="Are children welcome?"
+                >Da li su djeca dobrodošla?</span
+              ><svg><use href="#ic-chevron" /></svg>
+            </div>
+            <div class="faq-a">
+              <p
+                data-bs="Djeca svih uzrasta su dobrodošla. Dječiji krevetić dostupan je na upit."
+                data-en="Children of all ages are welcome. A baby cot is available on request."
+              >
+                Djeca svih uzrasta su dobrodošla. Dječiji krevetić dostupan je
+                na upit.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">
+              <span
+                data-bs="Da li apartman posjeduje roštilj?"
+                data-en="Does the apartment have a grill?"
+                >Da li apartman posjeduje roštilj?</span
+              ><svg><use href="#ic-chevron" /></svg>
+            </div>
+            <div class="faq-a">
+              <p
+                data-bs="Da, apartman posjeduje manji roštilj koji se može koristiti uz prethodnu najavu i rezervaciju."
+                data-en="Yes, the apartment has a small grill that can be used with prior notice and booking."
+              >
+                Da, apartman posjeduje manji roštilj koji se može koristiti uz
+                prethodnu najavu i rezervaciju.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">
+              <span
+                data-bs="Postoji li poseban režim dolaska autom tokom zimske sezone?"
+                data-en="Is there a special driving procedure during the winter season?"
+                >Postoji li poseban režim dolaska autom tokom zimske
+                sezone?</span
+              ><svg><use href="#ic-chevron" /></svg>
+            </div>
+            <div class="faq-a">
+              <p
+                data-bs="Da, s obzirom da put do apartmana presijeca glavna ski staza Babanovac, potrebno je vrijeme prelaska autom prilagoditi režimu rada ski lifta (do 9 sati i iza 16 sati)."
+                data-en="Yes, since the road to the apartment crosses the main Babanovac ski slope, you need to time your car crossing around the ski lift's operating hours (before 9:00 AM or after 4:00 PM)."
+              >
+                Da, s obzirom da put do apartmana presijeca glavna ski staza
+                Babanovac, potrebno je vrijeme prelaska autom prilagoditi režimu
+                rada ski lifta (do 9 sati i iza 16 sati).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="final-cta" id="kontakt">
+      <div class="deco"></div>
+      <div class="wrap">
+        <h2
+          data-bs="Rezervišite svoj planinski odmor"
+          data-en="Book your mountain getaway"
+        >
+          Rezervišite svoj planinski odmor
+        </h2>
+        <p
+          data-bs="Pošaljite upit ili provjerite dostupne termine direktno putem Booking.com profila apartmana — brzo i jednostavno."
+          data-en="Send an inquiry or check available dates directly through the apartment's Booking.com page — fast and simple."
+        >
+          Pošaljite upit ili provjerite dostupne termine direktno putem
+          Booking.com profila apartmana — brzo i jednostavno.
+        </p>
+        <div
+          style="
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+          "
+        >
+          <a
+            href="https://www.booking.com/hotel/ba/4-seasons-vlasic-lux-apartments.hr.html"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-gold"
+            ><svg><use href="#ic-shield" /></svg
+            ><span data-bs="Provjerite dostupnost" data-en="Check availability"
+              >Provjerite dostupnost</span
+            ></a
+          >
+          <a href="tel:+387000000" id="ctaCallBtn" class="btn btn-outline"
+            ><svg><use href="#ic-phone" /></svg
+            ><span data-bs="Pozovite nas" data-en="Call us"
+              >Pozovite nas</span
+            ></a
+          >
+        </div>
+
+        <form class="inquiry-card" id="inquiryForm">
+          <h3
+            data-bs="Ili nam pošaljite upit direktno"
+            data-en="Or send us an inquiry directly"
+          >
+            Ili nam pošaljite upit direktno
+          </h3>
+          <div class="inquiry-grid">
+            <div>
+              <label data-bs="Ime i prezime" data-en="Full name"
+                >Ime i prezime</label
+              >
+              <input type="text" id="inqName" required />
+            </div>
+            <div>
+              <label data-bs="Email" data-en="Email">Email</label>
+              <input type="email" id="inqEmail" required />
+            </div>
+            <div>
+              <label data-bs="Dolazak" data-en="Check-in">Dolazak</label>
+              <input type="date" id="inqCheckin" />
+            </div>
+            <div>
+              <label data-bs="Odlazak" data-en="Check-out">Odlazak</label>
+              <input type="date" id="inqCheckout" />
+            </div>
+            <div>
+              <label data-bs="Broj apartmana" data-en="Number of apartments"
+                >Broj apartmana</label
+              >
+              <select id="inqApts">
+                <option value="1" data-bs="1 apartman" data-en="1 apartment">
+                  1 apartman
+                </option>
+                <option
+                  value="2"
+                  data-bs="2 apartmana (kombinovano)"
+                  data-en="2 apartments (combined)"
+                >
+                  2 apartmana (kombinovano)
+                </option>
+              </select>
+            </div>
+            <div>
+              <label data-bs="Broj osoba" data-en="Number of guests"
+                >Broj osoba</label
+              >
+              <input type="number" id="inqGuests" min="1" max="16" value="2" />
+            </div>
+            <div class="full">
+              <label data-bs="Poruka (opcionalno)" data-en="Message (optional)"
+                >Poruka (opcionalno)</label
+              >
+              <textarea id="inqMsg"></textarea>
+            </div>
+            <div class="full inquiry-captcha">
+              <label style="margin: 0" data-bs="Koliko je" data-en="What is"
+                >Koliko je</label
+              >
+              <span id="inqCaptchaQ"></span>
+              <input
+                type="text"
+                id="inqCaptchaA"
+                style="width: 70px"
+                required
+              />
+            </div>
+            <input
+              class="inquiry-hp"
+              tabindex="-1"
+              autocomplete="off"
+              type="text"
+              id="inqWebsite"
+              name="website"
+            />
+          </div>
+          <div style="margin-top: 18px; text-align: center">
+            <button type="submit" class="btn btn-gold">
+              <svg><use href="#ic-mail" /></svg
+              ><span data-bs="Pošalji upit" data-en="Send inquiry"
+                >Pošalji upit</span
+              >
+            </button>
+          </div>
+          <p
+            class="inquiry-note"
+            data-bs="Klikom na „Pošalji upit” otvoriće se Vaš mail program sa već popunjenom porukom — preostaje samo da je pošaljete."
+            data-en="Clicking “Send inquiry” will open your email app with the message already filled in — all that's left is to send it."
+          >
+            Klikom na „Pošalji upit” otvoriće se Vaš mail program sa već
+            popunjenom porukom — preostaje samo da je pošaljete.
+          </p>
+          <p
+            class="inquiry-ok"
+            id="inquiryOk"
+            data-bs="Hvala! Vaš mail program bi se trebao otvoriti u novom prozoru/kartici."
+            data-en="Thank you! Your email app should now have opened in a new window/tab."
+          >
+            Hvala! Vaš mail program bi se trebao otvoriti u novom
+            prozoru/kartici.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <div class="foot-logo">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path
+                  d="M4 36 16 14 22 24 27 17 44 36Z"
+                  stroke="#c89a52"
+                  stroke-width="2.4"
+                  stroke-linejoin="round"
+                  fill="none"
+                />
+                <circle cx="16" cy="12" r="2" fill="#c89a52" />
+              </svg>
+              <b>4 Seasons Vlašić Lux Apartments</b>
+            </div>
+            <p
+              class="tagline"
+              data-bs="Udoban planinski dom, u svakom godišnjem dobu."
+              data-en="A comfortable mountain home, in every season."
+            >
+              Udoban planinski dom, u svakom godišnjem dobu.
+            </p>
+            <div class="foot-social" style="margin-top: 20px">
+              <a
+                href="https://www.facebook.com/p/4-Seasons-Vla%C5%A1i%C4%87-Lux-apartments-100085467160266/"
+                aria-label="Facebook"
+                ><svg><use href="#ic-fb" /></svg
+              ></a>
+              <a
+                href="https://www.instagram.com/4seasonsvlasic/"
+                aria-label="Instagram"
+                ><svg><use href="#ic-ig" /></svg
+              ></a>
+            </div>
+          </div>
+          <div class="foot-col">
+            <h4 data-bs="Brzi linkovi" data-en="Quick links">Brzi linkovi</h4>
+            <a href="#sobe" data-bs="Apartman" data-en="Apartment">Apartman</a>
+            <a href="#galerija" data-bs="Galerija" data-en="Gallery"
+              >Galerija</a
+            >
+            <a href="#ponude" data-bs="Ponude" data-en="Offers">Ponude</a>
+            <a href="#lokacija" data-bs="Lokacija" data-en="Location"
+              >Lokacija</a
+            >
+          </div>
+          <div class="foot-col">
+            <h4 data-bs="Kontakt" data-en="Contact">Kontakt</h4>
+            <a href="tel:+38762313520"
+              ><svg><use href="#ic-phone" /></svg>
+              <span id="footPhone">+387 62 313 520</span></a
+            >
+            <a href="https://wa.me/38762313520" target="_blank" rel="noopener"
+              ><svg><use href="#ic-whatsapp" /></svg>
+              <span data-bs="Viber/WhatsApp" data-en="Viber/WhatsApp"
+                >Viber/WhatsApp</span
+              ></a
+            >
+            <a href="mailto:4seasonsvlasic@gmail.com"
+              ><svg><use href="#ic-mail" /></svg>
+              <span id="footEmail">4seasonsvlasic@gmail.com</span></a
+            >
+          </div>
+          <div class="foot-col">
+            <h4 data-bs="Adresa" data-en="Address">Adresa</h4>
+            <div class="line">
+              <svg><use href="#ic-pin" /></svg>
+              <span>Šišava bb, 72286 Vlašić, BiH</span>
+            </div>
+          </div>
+        </div>
+        <div class="foot-bottom">
+          <span
+            data-bs="© 2026. 4 Seasons Vlašić Lux Apartments. Sva prava zadržana."
+            data-en="© 2026. 4 Seasons Vlašić Lux Apartments. All rights reserved."
+            >© 2026. 4 Seasons Vlašić Lux Apartments. Sva prava zadržana.</span
+          >
+          <span
+            data-bs="Smještaj dostupan putem Booking.com"
+            data-en="Accommodation available via Booking.com"
+            >Smještaj dostupan putem Booking.com</span
+          >
+        </div>
+      </div>
+    </footer>
+
+    <!-- ============ MOBILE STICKY BAR ============ -->
+    <div class="sticky-mobile">
+      <a href="tel:+38762313520" class="call"
+        ><svg><use href="#ic-phone" /></svg
+        ><span data-bs="Pozovite" data-en="Call">Pozovite</span></a
+      >
+      <a href="#pocetna" class="res"
+        ><svg><use href="#ic-shield" /></svg
+        ><span data-bs="Rezervišite" data-en="Book">Rezervišite</span></a
+      >
+    </div>
+
+    <script>
+      /* ---------- Mobile menu ---------- */
+      const burgerBtn = document.getElementById("burgerBtn"),
+        mobileMenu = document.getElementById("mobileMenu"),
+        mcloseBtn = document.getElementById("mcloseBtn");
+      burgerBtn.addEventListener("click", () =>
+        mobileMenu.classList.add("open"),
+      );
+      mcloseBtn.addEventListener("click", () =>
+        mobileMenu.classList.remove("open"),
+      );
+      mobileMenu
+        .querySelectorAll("a")
+        .forEach((a) =>
+          a.addEventListener("click", () =>
+            mobileMenu.classList.remove("open"),
+          ),
+        );
+
+      /* ---------- Language switch ---------- */
+      function applyLang(lang) {
+        document.querySelectorAll("[data-bs]").forEach((el) => {
+          if (lang === "en" && el.dataset.en !== undefined) {
+            el.textContent = el.dataset.en;
+          } else if (el.dataset.bs !== undefined) {
+            el.textContent = el.dataset.bs;
+          }
+        });
+      }
+      function setLang(lang) {
+        document.documentElement.setAttribute("lang", lang);
+        document
+          .querySelectorAll(".lang-switch button, .mlang button")
+          .forEach((b) =>
+            b.classList.toggle("active", b.dataset.lang === lang),
+          );
+        applyLang(lang);
+        localStorage.setItem("fs_lang", lang);
+      }
+      document
+        .querySelectorAll(".lang-switch button, .mlang button")
+        .forEach((b) =>
+          b.addEventListener("click", () => setLang(b.dataset.lang)),
+        );
+      try {
+        const saved = localStorage.getItem("fs_lang");
+        if (saved) setLang(saved);
+      } catch (e) {}
+
+      /* ---------- Guests stepper ---------- */
+      const counts = { adults: 2, children: 0 };
+      document.querySelectorAll("[data-step]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const key = btn.dataset.step,
+            dir = parseInt(btn.dataset.dir);
+          const min = key === "adults" ? 1 : 0;
+          counts[key] = Math.max(min, Math.min(10, counts[key] + dir));
+          document.getElementById(key + "Count").textContent = counts[key];
+        });
+      });
+
+      /* ---------- Dates default ---------- */
+      const ci = document.getElementById("checkin"),
+        co = document.getElementById("checkout");
+      const today = new Date();
+      const in30 = new Date(today.getTime() + 30 * 86400000);
+      const in33 = new Date(today.getTime() + 33 * 86400000);
+      function fmt(d) {
+        return d.toISOString().slice(0, 10);
+      }
+      ci.value = fmt(in30);
+      co.value = fmt(in33);
+      ci.min = fmt(today);
+      co.min = fmt(in30);
+      ci.addEventListener("change", () => {
+        co.min = ci.value;
+      });
+
+      /* ---------- Check availability -> Booking.com ---------- */
+      document.getElementById("checkBtn").addEventListener("click", () => {
+        const base =
+          "https://www.booking.com/hotel/ba/4-seasons-vlasic-lux-apartments.hr.html";
+        const params = new URLSearchParams({
+          checkin: ci.value,
+          checkout: co.value,
+          group_adults: counts.adults,
+          group_children: counts.children,
+          no_rooms: 1,
+        });
+        window.open(base + "?" + params.toString(), "_blank");
+      });
+
+      /* ---------- FAQ accordion ---------- */
+      document.querySelectorAll(".faq-q").forEach((q) => {
+        q.addEventListener("click", () => {
+          const item = q.parentElement;
+          const wasOpen = item.classList.contains("open");
+          document
+            .querySelectorAll(".faq-item")
+            .forEach((i) => i.classList.remove("open"));
+          if (!wasOpen) item.classList.add("open");
+        });
+      });
+
+      /* ---------- Gallery lightbox ---------- */
+      const galImgs = [...document.querySelectorAll(".gal-grid img")].map(
+        (i) => ({ src: i.src, alt: i.alt }),
+      );
+      let lbIndex = 0;
+      const lightbox = document.getElementById("lightbox"),
+        lbImg = document.getElementById("lbImg");
+      function openLb(i) {
+        lbIndex = i;
+        lbImg.src = galImgs[i].src;
+        lbImg.alt = galImgs[i].alt;
+        lightbox.classList.add("open");
+      }
+      document
+        .querySelectorAll(".gal-grid figure")
+        .forEach((f, i) => f.addEventListener("click", () => openLb(i)));
+      document
+        .getElementById("lbClose")
+        .addEventListener("click", () => lightbox.classList.remove("open"));
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) lightbox.classList.remove("open");
+      });
+      document
+        .getElementById("lbPrev")
+        .addEventListener("click", () =>
+          openLb((lbIndex - 1 + galImgs.length) % galImgs.length),
+        );
+      document
+        .getElementById("lbNext")
+        .addEventListener("click", () =>
+          openLb((lbIndex + 1) % galImgs.length),
+        );
+      document.addEventListener("keydown", (e) => {
+        if (!lightbox.classList.contains("open")) return;
+        if (e.key === "Escape") lightbox.classList.remove("open");
+        if (e.key === "ArrowLeft")
+          openLb((lbIndex - 1 + galImgs.length) % galImgs.length);
+        if (e.key === "ArrowRight") openLb((lbIndex + 1) % galImgs.length);
+      });
+
+      /* ---------- Inquiry form ---------- */
+      let inqA = 1,
+        inqB = 1;
+      function newCaptcha() {
+        inqA = 1 + Math.floor(Math.random() * 9);
+        inqB = 1 + Math.floor(Math.random() * 9);
+        const q = document.getElementById("inqCaptchaQ");
+        if (q) q.textContent = inqA + " + " + inqB + " ?";
+      }
+      newCaptcha();
+      const inquiryForm = document.getElementById("inquiryForm");
+      if (inquiryForm) {
+        inquiryForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          if (document.getElementById("inqWebsite").value) {
+            return;
+          } // honeypot
+          const ans = parseInt(
+            document.getElementById("inqCaptchaA").value,
+            10,
+          );
+          if (ans !== inqA + inqB) {
+            alert(
+              document.documentElement.lang === "en"
+                ? "Please solve the simple check correctly."
+                : "Molimo tačno riješite jednostavnu provjeru.",
+            );
+            newCaptcha();
+            document.getElementById("inqCaptchaA").value = "";
+            return;
+          }
+          const name = document.getElementById("inqName").value;
+          const email = document.getElementById("inqEmail").value;
+          const ci = document.getElementById("inqCheckin").value;
+          const co = document.getElementById("inqCheckout").value;
+          const apts =
+            document.getElementById("inqApts").selectedOptions[0].textContent;
+          const guests = document.getElementById("inqGuests").value;
+          const msg = document.getElementById("inqMsg").value;
+          const isEn = document.documentElement.lang === "en";
+          const subject = isEn
+            ? "Inquiry — 4 Seasons Vlašić Lux Apartments"
+            : "Upit — 4 Seasons Vlašić Lux Apartments";
+          const bodyLines = isEn
+            ? [
+                "Name: " + name,
+                "Email: " + email,
+                "Check-in: " + (ci || "-"),
+                "Check-out: " + (co || "-"),
+                "Apartments: " + apts,
+                "Guests: " + guests,
+                "Message: " + (msg || "-"),
+              ]
+            : [
+                "Ime: " + name,
+                "Email: " + email,
+                "Dolazak: " + (ci || "-"),
+                "Odlazak: " + (co || "-"),
+                "Apartmani: " + apts,
+                "Broj osoba: " + guests,
+                "Poruka: " + (msg || "-"),
+              ];
+          const body = bodyLines.join("\n");
+          window.location.href =
+            "mailto:4seasonsvlasic@gmail.com?subject=" +
+            encodeURIComponent(subject) +
+            "&body=" +
+            encodeURIComponent(body);
+          const ok = document.getElementById("inquiryOk");
+          if (ok) ok.style.display = "block";
+          newCaptcha();
+          document.getElementById("inqCaptchaA").value = "";
+        });
+      }
+    </script>
+  </body>
+</html>
